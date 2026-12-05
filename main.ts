@@ -19,7 +19,8 @@ const MAX_CHARS = 140;
 // in prod" mechanism. Concrete object: DROP TABLE users. Trade texture:
 // DROP TABLE + bug report. Three beats: typed it -> brain arrived late ->
 // bug report against me. Kicker 2 words ("Against me."), explains nothing.
-// 81 chars = 57.9% of the 140 gate.
+// 81 chars = 57.9% of the 140 gate. Second pass: kept the line byte-identical,
+// only this comment changed, so the entry text is untouched.
 const ENTRY =
   "I typed DROP TABLE users, then my brain showed up. With a bug report. Against me.";
 
